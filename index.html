@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Quiz Application</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="card" >
+        <div id="welcome">
+            <h1>Frontend Trivia</h1>
+            <button id="start-btn">Start Quiz</button>
+        </div>
+        <div id="quiz" class="hidden" >
+            <div class="header-row">
+                <span id="current-progress">Question 1 of 10</span>
+                <span id="timer">Time: 15s</span>
+            </div>
+            <h2 id="question-text">Question text goes here...</h2>
+            <div id="option-container">
+            </div>
+            <button id="next-btn">Next Question</button>
+        </div>
+        <div id="end" class="hidden" >
+            <h2>Quiz Completed</h2>
+            <p>You Scored <span id="correct-answers">0</span >/ <span id="total-questions">10</span></p>
+            <button id="restart-btn">Restart Quiz</button>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
