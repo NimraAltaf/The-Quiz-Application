@@ -4,8 +4,11 @@ A sleek, state-driven, single-page quiz application built completely from scratc
 
 The application dynamically manages data rendering, input validation states, and a synchronized asynchronous countdown clock to deliver an engaging, high-stakes user experience.
 
-![Quiz App Preview](screenshot.PNG)
+## 🚀 Live Demo
+* [View Live Project](https://nimraaltaf.github.io/The-Quiz-Application/)
 
+
+![Quiz App Preview](screenshot.PNG)
 ---
 
 ## 🚀 Features
